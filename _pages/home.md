@@ -61,6 +61,14 @@ We are a dynamic research group at the [School of Electrical and Electronic Engi
         <!-- 2026 논문 내용 -->
 
 		<div class="item active">
+          <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/TPAMI2026_PMS.png" alt="DN-Map LiDAR odometry and mapping" />
+          <div class="carousel-caption bg-dark mb-4">
+            <h3>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI 2026)</h3>
+            <p>Decomposition of Neural Discrete Representations for Efficient LiDAR Odometry and Mapping</p>
+          </div>
+        </div>
+
+		<div class="item active">
           <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/ECCV2026_CKS.png" alt="Slide" />
             <div class="carousel-caption bg-dark mb-4">
               <h3>Proc. of the European Conference on Computer Vision (ECCV 2026)</h3>
