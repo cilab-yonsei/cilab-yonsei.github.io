@@ -10,6 +10,30 @@
 #   page_exist: 0
 #   description: ""
 
+- title: "Cautious Context Steering for Language Model Personalization"
+  authors: "Gihoon Kim*, Jeyoung Lee*, Suhan Woo, Jangwon Oh, Sekwon Oh, Minsu Jeon and Euntai Kim"
+  conference: The 15th International Conference on Learning Representations (ICLR 2027)
+  year: 2027
+  month: Apr
+  venue: San Francisco, USA
+  vol:
+  vol_exist: 0
+  page:
+  page_exist: 0
+  description: ""
+
+- title: "KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models"
+  authors: "Junhyuk Lee*, Mangyu Kong*, Sekwon Oh and Euntai Kim"
+  conference: The 15th International Conference on Learning Representations (ICLR 2027)
+  year: 2027
+  month: Apr
+  venue: San Francisco, USA
+  vol:
+  vol_exist: 0
+  page:
+  page_exist: 0
+  description: ""
+
 - title: "Environmental Change Detection for Real-World Change Analysis"
   authors: Kyusik Cho, Suhan Woo, Hongje Seong and Euntai Kim
   conference: Proc. of the European Conference on Computer Vision (ECCV 2026)
