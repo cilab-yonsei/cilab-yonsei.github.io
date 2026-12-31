@@ -9,6 +9,38 @@
 #  description: 
 #  accepted:  
 
+- title: "Decomposition of Neural Discrete Representations for Efficient LiDAR Odometry and Mapping"
+  authors: Minseong Park, Suhan Woo and Euntai Kim
+  journal: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  year: 2027
+  vol: 48
+  issue: 12
+  page: 17138-17152
+  description: ""
+  accepted: 0  
+
+- title: "Revisiting Scene Change Detection with Pixel-Wise Temporal Fusion"
+  authors: Dong Yeop Kim, Keunhwan Kim, Jung-Hoon Hwang and Euntai Kim
+  journal: Sensors
+  year: 2026
+  month: Nov
+  vol: 26
+  issue: 22
+  page: 7168
+  description: ""
+  accepted: 0
+
+- title: "VLP: Voronoi-Like Path Planning"
+  authors: YooJin Kim, Euntai Kim, Soonkyum Kim
+  journal: IEEE Robotics and Automation Letters
+  year: 2026
+  month: Nov
+  vol: 11
+  issue: 11
+  page: 12600-12607
+  description: ""
+  accepted: 0
+
 - title: "Spatial-Prior Supervised Contrastive Learning for Robust Traffic Controller Detection"
   authors: Sangho Kim, Seunghyun Baik, Youngjo Lee and Euntai Kim 
   journal: International Journal of Control, Automation and Systems
@@ -20,28 +52,6 @@
   description: ""
   accepted: 0  
   
-- title: "Decomposition of Neural Discrete Representations for Efficient LiDAR Odometry and Mapping"
-  authors: Minseong Park, Suhan Woo and Euntai Kim
-  journal: IEEE Transactions on Pattern Analysis and Machine Intelligence
-  year: 2026
-  month: Aug
-  vol: 
-  issue: 
-  page: 
-  description: ""
-  accepted: 0  
-
-- title: "VLP: Voronoi-Like Path Planning"
-  authors: YooJin Kim, Euntai Kim, Soonkyum Kim
-  journal: IEEE Robotics and Automation Letters
-  year: 2026
-  month: Aug
-  vol: 
-  issue: 
-  page: 
-  description: ""
-  accepted: 0
-
 - title: "Enhancing Robustness to Device Heterogeneity in WiFi-Based Indoor Localization"
   authors: Adrián García*, Jorge Beltrán, Noelia Hernández, Ignacio Parra and Euntai Kim
   journal: Journal of Sensor and Actuator Networks
